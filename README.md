@@ -1,7 +1,8 @@
 ## Hi 👋
 
 Saya **Al**.<br>
-Saat ini saya adalah **Student FullStack Web Developer** di ([https://www.dicoding.com/](https://www.dicoding.com/)).
+saya seorang Junior Fullstack Web Developer lulusan dari **Bootcamp FullStack Web Developer Batch 15** di ([https://www.dicoding.com/](https://www.dicoding.com/)).
+
 
 <br>Link Linkedin:<br>
 ([https://www.linkedin.com/in/alfagvx/](https://www.linkedin.com/in/alfagvx/)).
